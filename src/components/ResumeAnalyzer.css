@@ -1,0 +1,481 @@
+
+/* RESUME ANALYZER */
+
+.resume-analyzer-section {
+  margin-top: 45px;
+  width: 100%;
+}
+
+.resume-analyzer-heading {
+  margin-bottom: 25px;
+}
+
+.resume-analyzer-heading h2 {
+  color: white;
+  font-size: 28px;
+  margin: 10px 0;
+}
+
+.resume-analyzer-heading p {
+  color: #aaa3c1;
+  font-size: 14px;
+}
+
+.resume-analyzer-card,
+.resume-results {
+  padding: 28px;
+  border: 1px solid rgba(160, 120, 255, 0.2);
+  border-radius: 18px;
+  background: linear-gradient(145deg, #1d1a32, #151426);
+}
+
+.resume-upload-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 35px 15px;
+  border: 2px dashed #65518a;
+  border-radius: 14px;
+  cursor: pointer;
+  text-align: center;
+  color: white;
+}
+
+.resume-upload-box:hover {
+  border-color: #a77cff;
+  background: rgba(129, 84, 235, 0.08);
+}
+
+.resume-upload-icon {
+  font-size: 35px;
+}
+
+.resume-upload-box span {
+  color: #aaa3c1;
+  font-size: 13px;
+}
+
+.resume-upload-box input {
+  display: none;
+}
+
+.resume-role-selection {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.resume-role-selection label {
+  color: #ddd5f0;
+  font-size: 14px;
+}
+
+.resume-role-selection select {
+  width: 100%;
+  padding: 13px;
+  border-radius: 9px;
+  border: 1px solid #65518a;
+  background: #211f34;
+  color: white;
+  outline: none;
+}
+
+.analyze-resume-button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 22px;
+  border: none;
+  border-radius: 10px;
+  background: #8154eb;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.analyze-resume-button:hover {
+  background: #956df0;
+}
+
+.analyze-resume-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.resume-error {
+  margin-top: 15px;
+  color: #ff8585;
+  font-size: 13px;
+}
+
+.resume-results {
+  margin-top: 25px;
+}
+
+.resume-result-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.resume-result-heading h3 {
+  color: white;
+  margin: 10px 0;
+  font-size: 22px;
+}
+
+.resume-result-heading p {
+  color: #aaa3c1;
+  font-size: 13px;
+}
+
+.resume-score {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.resume-score strong {
+  color: #c5a8ff;
+  font-size: 32px;
+}
+
+.resume-score span {
+  color: #aaa3c1;
+  font-size: 12px;
+}
+
+.resume-progress-track {
+  height: 9px;
+  background: #302344;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 22px 0;
+}
+
+.resume-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #8154eb, #c18aff);
+  border-radius: 20px;
+  transition: width 0.5s ease;
+}
+
+.resume-skill-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.resume-skill-group,
+.resume-detected-section {
+  padding: 18px;
+  border-radius: 12px;
+  background: #211f34;
+}
+
+.resume-skill-group h4,
+.resume-detected-section h4 {
+  color: white;
+  margin: 0 0 15px;
+}
+
+.resume-skill-group p,
+.resume-detected-section p {
+  color: #aaa3c1;
+  font-size: 13px;
+}
+
+.resume-skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.matched-skill,
+.missing-skill,
+.detected-skill {
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.matched-skill {
+  background: rgba(46, 180, 120, 0.15);
+  color: #70e0a8;
+}
+
+.missing-skill {
+  background: rgba(255, 170, 80, 0.13);
+  color: #ffbd79;
+}
+
+.detected-skill {
+  background: #302344;
+  color: #d9c8ff;
+}
+
+.resume-detected-section {
+  margin-top: 20px;
+}
+
+.resume-disclaimer {
+  margin-top: 20px;
+  color: #aaa3c1;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+@media (max-width: 650px) {
+  .resume-skill-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .resume-result-heading {
+    align-items: flex-start;
+  }
+
+  .resume-analyzer-card,
+  .resume-results {
+    padding: 18px;
+  }
+}
+
+/* PERSONALIZED CAREER ROADMAP */
+
+.career-roadmap {
+  margin-top: 30px;
+  padding-top: 25px;
+  border-top: 1px solid rgba(160, 120, 255, 0.2);
+}
+
+.roadmap-heading h3 {
+  color: white;
+  font-size: 22px;
+  margin: 10px 0;
+}
+
+.roadmap-heading p {
+  color: #aaa3c1;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.roadmap-progress {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 22px 0;
+  color: #c5a8ff;
+  font-size: 13px;
+}
+
+.roadmap-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.roadmap-card {
+  padding: 20px;
+  border-radius: 14px;
+  background: #211f34;
+  border: 1px solid rgba(160, 120, 255, 0.2);
+}
+
+.roadmap-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.roadmap-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #8154eb;
+  color: white;
+}
+
+.roadmap-card-heading h4 {
+  color: white;
+  margin: 0 0 4px;
+}
+
+.roadmap-card-heading small {
+  color: #aaa3c1;
+}
+
+.roadmap-status {
+  margin-left: auto;
+  color: #c5a8ff;
+  font-size: 11px;
+}
+
+.roadmap-label {
+  color: #c5a8ff;
+  font-size: 13px;
+  margin-top: 22px;
+}
+
+.roadmap-card ul {
+  padding-left: 20px;
+  color: #c2bdd2;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.roadmap-task {
+  padding: 13px;
+  border-radius: 9px;
+  background: #302344;
+  margin-top: 15px;
+}
+
+.roadmap-task strong {
+  color: #c5a8ff;
+  font-size: 12px;
+}
+
+.roadmap-task p {
+  color: white;
+  font-size: 13px;
+  margin: 7px 0 0;
+}
+
+.roadmap-complete-button {
+  width: 100%;
+  margin-top: 16px;
+  padding: 11px;
+  border: 1px solid #8154eb;
+  border-radius: 8px;
+  background: transparent;
+  color: #c5a8ff;
+  cursor: pointer;
+}
+
+.roadmap-complete-button:hover {
+  background: #8154eb;
+  color: white;
+}
+
+.roadmap-completed {
+  border-color: #46b98a;
+}
+
+.roadmap-completed .roadmap-number {
+  background: #258b65;
+}
+
+.roadmap-success {
+  color: #70e0a8;
+  padding: 18px;
+  background: rgba(46, 180, 120, 0.1);
+  border-radius: 10px;
+}
+
+@media (max-width: 650px) {
+  .roadmap-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .roadmap-progress {
+    flex-direction: column;
+  }
+}
+
+/* PERSISTENT LEARNING ROADMAP UPGRADES */
+
+.roadmap-progress-track {
+  height: 9px;
+  width: 100%;
+  background: #302344;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 12px 0 24px;
+}
+
+.roadmap-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #8154eb, #c18aff);
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+.next-skill-card {
+  padding: 22px;
+  margin: 20px 0 25px;
+  border: 1px solid #8154eb;
+  border-radius: 14px;
+  background: linear-gradient(
+    120deg,
+    rgba(129, 84, 235, 0.2),
+    rgba(33, 31, 52, 0.95)
+  );
+}
+
+.next-skill-card h3 {
+  color: white;
+  font-size: 24px;
+  margin: 12px 0 8px;
+}
+
+.next-skill-card p {
+  color: #c2bdd2;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.next-skill-level {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 6px 11px;
+  background: #302344;
+  color: #d9c8ff;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.roadmap-next {
+  border: 1px solid #956df0;
+  box-shadow: 0 0 18px rgba(129, 84, 235, 0.12);
+}
+
+.roadmap-next .roadmap-number {
+  background: #956df0;
+}
+
+.roadmap-completed {
+  border-color: #46b98a;
+  opacity: 0.85;
+}
+
+.roadmap-completed .roadmap-number {
+  background: #258b65;
+}
+
+.roadmap-success {
+  padding: 20px;
+  margin: 20px 0;
+  border: 1px solid rgba(70, 185, 138, 0.4);
+  border-radius: 12px;
+  background: rgba(46, 180, 120, 0.1);
+  color: #70e0a8;
+}
+
+.roadmap-success h3 {
+  margin: 0 0 10px;
+  color: #70e0a8;
+}
+
+.roadmap-success p {
+  font-size: 13px;
+  line-height: 1.6;
+}
